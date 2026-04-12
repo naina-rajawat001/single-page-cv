@@ -13,15 +13,18 @@ address{
 }
 
 body{
-    padding: 5% 5%;
+    padding: 2% 2%;
     font-family: "Nunito", sans-serif;
 }
 
 main{
     border: 3px solid rgb(43, 43, 43);
-    padding: 6% 6%;
+    padding: 4% 4%;
+    max-width: 600px;
+    max-height: 60%;
+    margin: 0 auto;
 }
  
 section{
-    width: 550px;
+    width: 80%;
 }
